@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+
+# Logs
+*.log
+log.txt
+
+# MySQL Workbench backups
+*.mwb.bak
